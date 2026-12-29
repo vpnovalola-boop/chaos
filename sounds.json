@@ -1,0 +1,38 @@
+{
+  "bolt": {
+    "sounds": [
+      "chaosweaver:bolt"
+    ],
+    "subtitle": "subtitles.chaosweaver.magic"
+  },
+  "grip": {
+    "sounds": [
+      "chaosweaver:grip"
+    ],
+    "subtitle": "subtitles.chaosweaver.magic"
+  },
+  "mind": {
+    "sounds": [
+      "chaosweaver:mind"
+    ],
+    "subtitle": "subtitles.chaosweaver.magic"
+  },
+  "blink": {
+    "sounds": [
+      "chaosweaver:blink"
+    ],
+    "subtitle": "subtitles.chaosweaver.magic"
+  },
+  "shield": {
+    "sounds": [
+      "chaosweaver:shield"
+    ],
+    "subtitle": "subtitles.chaosweaver.magic"
+  },
+  "wave": {
+    "sounds": [
+      "chaosweaver:wave"
+    ],
+    "subtitle": "subtitles.chaosweaver.magic"
+  }
+}
